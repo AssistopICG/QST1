@@ -1,3 +1,13 @@
+/* Variables de color para mantener consistencia */
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #2980b9;
+    --accent-hover: #3498db;
+    --bg-color: #f4f7f6;
+    --text-color: #333;
+    --white: #ffffff;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,38 +16,197 @@
 }
 
 body {
-    background-color: #f4f7f6;
-    color: #333;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    padding: 20px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
 }
 
+/* --- NAVEGACIÓN --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+.btn-login {
+    background-color: var(--primary-color);
+    color: var(--white) !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+.btn-login:hover {
+    background-color: var(--text-color);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #bdc3c7;
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--white);
+    color: var(--primary-color);
+}
+
+/* --- SERVICIOS --- */
+.services {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 400px;
+    text-align: left;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.link-arrow {
+    text-decoration: none;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    margin-top: 40px;
+}
+
+/* --- ESTILOS PARA EL FORMULARIO DE CONTACTO (Mantenidos y adaptados) --- */
+/* Se aplica a la clase .container que ya tienes en contacto.html */
 .container {
-    background-color: #ffffff;
+    background-color: var(--white);
     padding: 40px;
     border-radius: 10px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
     max-width: 500px;
     width: 100%;
+    margin: 50px auto; /* Centra el formulario en la página de contacto */
 }
 
-header {
+.container header {
     text-align: center;
     margin-bottom: 30px;
-}
-
-h1 {
-    color: #2c3e50;
-    margin-bottom: 10px;
-}
-
-p {
-    color: #7f8c8d;
-    font-size: 0.95rem;
-    line-height: 1.5;
 }
 
 .form-group {
@@ -48,7 +217,7 @@ label {
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: #2c3e50;
+    color: var(--primary-color);
 }
 
 input, select, textarea {
@@ -61,15 +230,15 @@ input, select, textarea {
 }
 
 input:focus, select:focus, textarea:focus {
-    border-color: #3498db;
+    border-color: var(--accent-color);
     outline: none;
 }
 
-button {
+button[type="submit"] {
     width: 100%;
     padding: 15px;
-    background-color: #2980b9;
-    color: white;
+    background-color: var(--accent-color);
+    color: var(--white);
     border: none;
     border-radius: 5px;
     font-size: 1.1rem;
@@ -78,12 +247,6 @@ button {
     transition: background-color 0.3s;
 }
 
-button:hover {
-    background-color: #3498db;
-}
-
-#mensaje-estado {
-    margin-top: 15px;
-    text-align: center;
-    font-weight: bold;
+button[type="submit"]:hover {
+    background-color: var(--accent-hover);
 }
