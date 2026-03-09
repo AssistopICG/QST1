@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality Systems | Soluciones IA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quality Systems</h1>
+            <p>Impulsa tu empresa con Inteligencia Artificial. Solicita un sistema a medida o asesoría experta.</p>
+        </header>
+
+        <form id="formulario-contacto">
+            <div class="form-group">
+                <label for="nombre">Nombre o Empresa:</label>
+                <input type="text" id="nombre" required placeholder="Ej. Logística XYZ">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" required placeholder="tu@correo.com">
+            </div>
+
+            <div class="form-group">
+                <label for="servicio">¿Qué necesitas?</label>
+                <select id="servicio" required>
+                    <option value="" disabled selected>Selecciona una opción...</option>
+                    <option value="Sistema de Gestión con IA">Desarrollo de Sistema con IA</option>
+                    <option value="Asesoría Técnica">Asesoría Técnica</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="detalles">Cuéntanos sobre tu proyecto o problema:</label>
+                <textarea id="detalles" rows="4" required placeholder="Describe brevemente lo que buscas optimizar..."></textarea>
+            </div>
+
+            <button type="submit" id="btn-enviar">Solicitar Contacto</button>
+            <p id="mensaje-estado"></p>
+        </form>
+    </div>
+
+    <script type="module" src="app.js">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "firebase/app";
+        import { getAnalytics } from "firebase/analytics";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+        // Your web app's Firebase configurations
+        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+        const firebaseConfig = {
+        apiKey: "AIzaSyAB0wJv0jWGNXYEOhGjeUpOVfoQfMyBJ10",
+        authDomain: "qsdb-t1.firebaseapp.com",
+        projectId: "qsdb-t1",
+        storageBucket: "qsdb-t1.firebasestorage.app",
+        messagingSenderId: "451612389684",
+        appId: "1:451612389684:web:5c9b0de68c52db89b77561",
+        measurementId: "G-89QWQ2CBJM"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+    </script>
+</body>
+</html>
