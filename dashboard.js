@@ -3,12 +3,13 @@ import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/fi
 
 // TU OBJETO DE CONFIGURACIÓN
 const firebaseConfig = {
-  apiKey: "TU_API_KEY",
-  authDomain: "TU_DOMINIO",
-  projectId: "TU_PROJECT_ID",
-  storageBucket: "TU_BUCKET",
-  messagingSenderId: "TU_SENDER_ID",
-  appId: "TU_APP_ID"
+    apiKey: "AIzaSyAB0wJv0jWGNXYEOhGjeUpOVfoQfMyBJ10",
+    authDomain: "qsdb-t1.firebaseapp.com",
+    projectId: "qsdb-t1",
+    storageBucket: "qsdb-t1.firebasestorage.app",
+    messagingSenderId: "451612389684",
+    appId: "1:451612389684:web:5c9b0de68c52db89b77561",
+    measurementId: "G-89QWQ2CBJM"
 };
 
 const app = initializeApp(firebaseConfig);
