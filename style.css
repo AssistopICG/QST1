@@ -250,3 +250,82 @@ button[type="submit"] {
 button[type="submit"]:hover {
     background-color: var(--accent-hover);
 }
+
+/* --- ESTILOS DEL DASHBOARD --- */
+.dashboard-body {
+    align-items: flex-start; /* Sobrescribe el centrado vertical del body base */
+    padding: 0;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    width: 100%;
+}
+
+.dashboard-header {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.user-display {
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+.btn-logout {
+    background-color: #e74c3c !important;
+    color: var(--white) !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+.btn-logout:hover {
+    background-color: #c0392b !important;
+}
+
+/* --- TABLA DE DATOS --- */
+.table-responsive {
+    overflow-x: auto;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.data-table th, .data-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.data-table th {
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-weight: 600;
+}
+
+.data-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.badge-nuevo {
+    background-color: #f1c40f;
+    color: #333;
+}
